@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   
+    <section id="HEADER">
+        <a href="#"><img src="IMAGE/LOGO/L1.png" class="LOGO" ></a>
+
+        <div>
+            <u1 id="NAVBAR">
+                <li ><a href="loginpage.html">Login/Sign up</a></li>
+                <li ><a class="active" href="Home.html">Home</a></li>
+                <li ><a href="shop.html">Shop</a></li>
+                <li ><a href="blog.html">Blog</a></li>
+                <li ><a href="about.html">About US</a></li>
+                <li ><a href="contact.html">Contact US</a></li>
+                <li id="SIDE-BAG"><a href="cart.html"><i class="fa-solid fa-cart-shopping" style="color: #81b418;"></i></a></li>
+                <a href="#" id="CLOSE"><i class="fa-regular fa-circle-xmark" style="color: #ffffff;"></i></a>
+            </u1>
+        </div>
+
+        <div id="MOBILE">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping" style="color: #81b418;"></a></i>
+            <i id="MENU-BAR" class="fa-solid fa-grip" style="color: #81b418;"></i>
+        </div>   
+    </section>
+
+    <section id="NOTICEBOARD">
+        <h4>"It's CHILLY outside, and our SALES is heating UP!"</h4>
+        <h2>super value deals</h2>
+        <h1>on all products</h1>
+        <p1>save more with coupons & up to 70% off!</p1>
+        <p2><span><strong>💕 Wild discounts</strong></span> </p2>
+        <button><a href="shop.html">Shop Now</a></button>
+    </section>
+
+    <section id="FEATURE" class="section-p1">
+
+        <div class="fe-box">
+            <div class="image-box">
+                <img src="IMAGE/FEATURE/F1.png">
+            </div>
+    
+            <div class="content">
+                <h2>FREE SHIPPING</h2>
+                <p>Get it fast and free ==> Enjoy the perks💕 Don't miss the deals</p>
+            </div>
+        </div>
+
+        <div class="fe-box">
+            <div class="image-box">
+                <img src="IMAGE/FEATURE/F2.png">
+            </div>
+    
+            <div class="content">
+                <h2>RESPONSIBILITIES</h2>
+                <p>connecting continents beyond boundaries 🥰 where every mile counts</p>
+            </div>
+        </div>
+
+        <div class="fe-box">
+            <div class="image-box">
+                <img src="IMAGE/FEATURE/F3.png">
+            </div>
+    
+            <div class="content">
+                <h2>GLOBAL=></h2>
+                <p>ON-time⏰ Every time delivering services </p>
+            </div>
+        </div>
+
+        <div class="fe-box">
+            <div class="image-box">
+                <img src="IMAGE/FEATURE/F4.png">
+            </div>
+    
+            <div class="content">
+                <h2>TRANSFORMING</h2>
+                <p>Class apart in delivery excellence quick and cool</p>
+            </div>
+        </div>
+
+        <div class="fe-box">
+            <div class="image-box">
+                <img src="IMAGE/FEATURE/F5.png">
+            </div>
+    
+            <div class="content">
+                <h2>CLEVER TOUCH</h2>
+                <p>Delivering dreams worldwide - routes for efficient</p>
+            </div>
+        </div>
+
+        <div class="fe-box">
+            <div class="image-box">
+                <img src="IMAGE/FEATURE/F6.png">
+            </div>
+    
+            <div class="content">
+                <h2>SOLUTIONS</h2>
+                <p>Touch to seamless begins with professional </p>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="MAIN" class="section-p1">
+        <h2>New Arrivals</h2>
+        <p>✨Where trends meet tradition 😍</p>
+
+        <div class="wrapper">
+
+            <div id="SEARCH-CONTAINER">
+                <input type="text" name="" id="find" placeholder="search here...." onkeyup="search()"> 
+            </div>
+
+           <div class="Default-Sales">
+
+            <div class="sales" onclick="window.location.href='PRODUCT1.html';">
+                <img src="IMAGE/DEFAULT-SALES/SALES 1/S1.jpg" alt="">
+
+                <div class="description">
+                    <span>adidas</span>
+                    <h5>Cartoon Astronaut T-shirts<br><strong>PRODUCT.NO:- 0001</strong></h5>
+
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <h4>INR 500</h4>
+                </div>
+
+                <div class="whiselist">
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                </div>
+            </div>
+            
+            <div class="sales">
+                <img src="IMAGE/DEFAULT-SALES/SALES 2/S2.jpg" alt="">
+
+                <div class="description">
+                    <span>adidas</span>
+                    <h5>Carton Leave T-shirts</h5>
+
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <h4>INR 450</h4>
+                </div>
+
+                <div class="whiselist">
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                </div>
+            </div>
+
+            <div class="sales">
+                <img src="IMAGE/DEFAULT-SALES/SALES 2/S3.jpg" alt="">
+
+                <div class="description">
+                    <span>adidas</span>
+                    <h5>Rose Multicolor T-shirts</h5>
+
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <h4>INR 500</h4>
+                </div>
+
+                <div class="whiselist">
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                </div>
+            </div>
+
+            <div class="sales">
+                <img src="IMAGE/DEFAULT-SALES/SALES 2/S4.jpg" alt="">
+
+                <div class="description">
+                    <span>adidas</span>
+                    <h5>Purple Flowering T-shirts</h5>
+
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <h4>INR 350</h4>
+                </div>
+
+                <div class="whiselist">
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                </div>
+            </div>
+
+            <div class="sales">
+                <img src="IMAGE/DEFAULT-SALES/SALES 2/S5.jpg" alt="">
+
+                <div class="description">
+                    <span>adidas</span>
+                    <h5>Pink Flower Tshirts</h5>
+
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <h4>INR 600</h4>
+                </div>
+
+                <div class="whiselist">
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                </div>
+            </div>
+
+            <div class="sales">
+                <img src="IMAGE/DEFAULT-SALES/SALES 2/S6.jpg" alt="">
+
+                <div class="description">
+                    <span>adidas</span>
+                    <h5>2 in 1 Double Routed</h5>
+
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <h4>INR 999</h4>
+                </div>
+
+                <div class="whiselist">
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                </div>
+            </div>
+
+            <div class="sales">
+                <img src="IMAGE/DEFAULT-SALES/SALES 2/S7.jpg" alt="">
+
+                <div class="description">
+                    <span>adidas</span>
+                    <h5>Short Knickers</h5>
+
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <h4>INR 350</h4>
+                </div>
+
+                <div class="whiselist">
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                </div>
+            </div>
+
+            <div class="sales">
+                <img src="IMAGE/DEFAULT-SALES/SALES 2/S8.jpg" alt="">
+
+                <div class="description">
+                    <span>adidas</span>
+                    <h5>Ash Short</h5>
+
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <h4>INR 700</h4>
+                </div>
+
+                <div class="whiselist">
+                    <a href="#"><i class="fa-regular fa-heart"></i></a>
+                </div>
+            </div>
+
+           </div>
+
+        </div>   
+    </section>
+
+    <section  id="SUB-BANNER-1" class="section-p1">
+        <div class="banner-box-1">
+            <h4>Crazy Deals</h4>
+            <h2>Buy 1 Get 1 Free</h2>
+            <span>The best classic dress is on sales at SPOT KING</span>
+            <button class="sub-banner"><a href="Crazydeals.html">Learn more</a></button>
+        </div>
+
+        <div class="banner-box-2">
+            <h4>Spring/Summer</h4>
+            <h2>Double the Pleasure</h2>
+            <span>The best classic dress is on sales at SPOT KING</span>
+            <button class="sub-banner"><a href="Spring&Summer.html">Collection</a></button>
+        </div>
+
+        <div class="banner-box-3">
+            <h4>Big Sale !</h4>
+            <h2>Upcoming Season</h2>
+            <span>The best classic dress is on sales at SPOT KING</span>
+            <button class="sub-banner"><a href="Big Sale !.html">Join US</a></button>
+        </div>
+
+        <div class="banner-box-4">
+            <h2>Collecting moments, <br>not things </h2>
+            <span>The best classic dress is on sales at SPOT KING</span>
+            <button class="sub-banner"><a href="Deals Every - corner.html">Unlock Now</a></button>
+        </div>
+    </section>
+
+    <section id="NEWSLETTER" class="section-p1 section-m1">
+        <div class="news">
+            <h4>Sign up for Newsletters</h4>
+            <p>Get E-Mail Updates about our latest Shop and <span> Special offers.</span> </p>
+        </div>
+
+        <div class="holder">
+            <input type="text" placeholder="Your email address">
+            <button class="normal">sign up</button>
+        </div>
+    </section>
+    
+    <footer class="section-p1">
+
+        <div class="column">
+            <img class="logo" src="" alt="">
+            <h4>Reach Us</h4>
+            <p><strong>Address:</strong> <a href="https://www.google.co.in/maps/place/43,+2nd+Mill+St,+Sevvalpatti,+Kovilpatti,+Tamil+Nadu+628501/@9.1814776,77.8714,17z/data=!4m6!3m5!1s0x3b06b266e5b9de8b:0x588418556f5e8e97!8m2!3d9.1803808!4d77.8748528!16s%2Fg%2F11pysc0_z9?entry=ttu&g_ep=EgoyMDI0MTIwNC4wIKXMDSoASAFQAw%3D%3D"> 43/1, MILLSTREET- 2 KOVILPATTI-628501, THOOTHUKUDI</a></p>
+            <p><strong>Phone:</strong><a href="tel:+91 7598597586"> +91 7598597586</a> /  <a href="tel:+91 7448849705"> +91 7448849705</a></p>
+            <p><strong>Hours:</strong> 9:00 - 20:00/ MON - SAT</p>
+        
+
+         <div class="follow">
+            <h4>Follow us</h4>
+
+            <div class="icons">
+                <i class="fa-brands fa-facebook" style="color: #316ff6;"></i>
+                <i class="fa-brands fa-square-instagram" style="color: #ff0000;"></i>
+                <i class="fa-brands fa-square-x-twitter" style="color: #000000;"></i>
+                <i class="fa-brands fa-youtube" style="color: #ff0000;"></i>
+                <i class="fa-brands fa-pinterest" style="color: #ff0000;"></i>
+            </div>  
+
+         </div>
+
+        </div>
+
+        <div class="column">
+            <h4>About</h4>
+            <a href="About.html"> About us</a>
+            <a href="#">Careers</a>
+            <a href="Contact.html">Contact Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms and Condition</a>
+        </div>
+
+        <div class="column">
+            <h4>Account Info</h4>
+            <a href="#">Help</a>
+            <a href="#">My Account</a>
+            <a href="#">My Wishlist</a>
+            <a href="loginpage.html">Sign In</a>
+            <a href="#">Track my Orders</a>
+            <a href="Cart.html">View Cart</a>
+        </div>
+
+        <div class="installer">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+
+            <div class="OS">
+                <img src="IMAGE/PAYMENT/IOS.jpg" alt="">
+                <img src="IMAGE/PAYMENT/ANDROID-OS.jpg" alt="">  
+            </div>
+
+            <div class="gateway">
+                <p>Secured Payment Gateways</p>
+                <img src="IMAGE/PAYMENT/GATEWAY.jpeg" alt="">
+            </div>
+        </div> 
+    </footer>
+
+    <section>
+        <div class="copyright">
+            <p>© 2020-2024 SPOTKING.com</p>
+        </div>
+    </section>
+
+    <script>
+        var prevScrollpos = window.pageYOffset;
+        window.onscroll = function() {
+        var currentScrollPos = window.pageYOffset;
+          if (prevScrollpos > currentScrollPos) {
+            document.getElementById("HEADER").style.top = "0";
+          } else {
+            document.getElementById("HEADER").style.top = "-150px";
+          }
+          prevScrollpos = currentScrollPos;
+        }
+    </script>
+
+    <script>
+        function search () {
+            let filter = document.getElementById('find').value.toUpperCase();
+            let item = document.querySelectorAll('.sales');
+            let l = document.getElementsByTagName('h5');
+            for(var i = 0;i<=l.length;i++){ 
+            let a=item[i].getElementsByTagName('h5')[0]; 
+            let value=a.innerHTML || a.innerText || a.textContent; 
+            if(value.toUpperCase().indexOf(filter) > -1) {
+                item[i].style.display="";
+                } 
+            else { 
+                item[i].style.display="none";
+                }
+            }
+        }
+    </script>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
